@@ -45,5 +45,7 @@ https://www.bseindia.com/corporates/ann.html
 ***
 Great App for IPO updates , GMP(approx) , subscription figures etc suggested by @ChandanPrasad: https://linktr.ee/ipoji
 ***
+19/2
+***
 Al Brooks - Price Action books full set: https://mega.nz/folder/5NY0QZpA#drEb_9YkuApr2htL5DtMqA
 (Decryption Key: drEb_9YkuApr2htL5DtMqA)

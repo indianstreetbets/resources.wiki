@@ -1,9 +1,10 @@
-# Welcome to the IndianStreetBets resources wiki!
-***
+# Welcome to the IndianStreetBets Resources Wiki!
+
 # Index
 1. [Important Links](https://github.com/indianstreetbets/resources/wiki#important-links)
 1. [Books](https://github.com/indianstreetbets/resources/wiki/Home/_wiki#books)
 1. [Courses](https://github.com/indianstreetbets/resources/wiki/Home/_wiki#courses)
+***
 ## Important Links
 > Free Strategy builder for FnO: https://www.indianstreetbets.co/options (Enable all cookies)
 > ***

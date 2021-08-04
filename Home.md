@@ -1,6 +1,6 @@
 # Welcome to the IndianStreetBets Resources Wiki!
 
-# Index
+## Index
 1. [Important Links](https://github.com/indianstreetbets/resources/wiki#important-links)
 1. [Books](https://github.com/indianstreetbets/resources/wiki/Home/_wiki#books)
 1. [Courses](https://github.com/indianstreetbets/resources/wiki/Home/_wiki#courses)

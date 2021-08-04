@@ -25,12 +25,6 @@
 > ***
 > Option Guides for download: https://optionalpha.com/members/guides-checklists
 > ***
-> Rachana Ranade All Courses
-> 1. Basics of Stock Market
-> 2. Fundamental Analysis
-> 3. Technical Analysis
-> https://mega.nz/folder/XtwQkLwL#NHI2kkA2OXZdEysZbmxHFA
-> ***
 > https://marginvalue.com/ this link was posted by @False-Airline6275 , this is really a good site which gives good insights on  valuation and performance of a company.
 > ***
 > Learn Accounting For FREE: https://www.learnaccountingforfree.com/categories/accounting-courses
@@ -131,53 +125,59 @@
 > Beginners on Financial Statements Analysis: https://cdn.discordapp.com/attachments/810915833122783292/871767211423985674/Financial_Statements_Demystified_2009.pdf
 ***
 ## Courses
-Dummies Guide To Options 1: https://www.youtube.com/watch?v=m0JuFJGfZQ0&list=PL2WBliq9DVzudjwmvjWeIpUZMKBnJ8O7N
-***
-Option Guides for download: https://optionalpha.com/members/guides-checklists	
-***
-Rachana Ranade All Courses: https://mega.nz/folder/xgdWnDLb#s3KOdZETPzfhGPNJ6Gty7w	
-***
-Cryptocurrency course: https://mega.nz/folder/t5AHHYzK#1tJXwpfYFHOSPrVdUDXlcw	
-***
-MULTIPLE trading and investing courses free: https://mega.nz/folder/4kghlRza#mPEGbLTy55UBoLxK08GP4g/folder/co5RRbID	
-***
-Mega folders by Snitch_2411:
-https://mega.nz/folder/4kghlRza#mPEGbLTy55UBoLxK08GP4g/folder/co5RRbIDD	
-https://mega.nz/folder/XtwQkLwL#NHI2kkA2OXZdEysZbmxHFA	
-https://mega.nz/folder/xgdWnDLb#s3KOdZETPzfhGPNJ6Gty7ww	
-***
-Booming Bulls Premium course: https://mega.nz/folder/iZEUwRLL#Occ1VTwrErEtJiDz1av3UQ	
-***
-E book collection by eleven: https://drive.google.com/drive/folders/1eIpH0RyJCGCQvhHZ8miP-DaGwU9bWqLb	
-***
-Mega folder by nilang: https://mega.nz/folder/b4tXTToB#jVuDVVPVJwOSqzh2t-IjJw	
-***
-Mega 7.9TB folder by @***** ka sarkar: https://mega.nz/folder/ZyIFzILA#Hpg-s4ry-i9NHLW65VweIQ	
-***
-Mega folder by AT127: https://mega.nz/folder/W1wmxQIb#f6YJ5WjVpaRiehnzYM5sfA	
-***
-Madras Trader Course: https://mega.nz/folder/JFtkWJbI#gt1FQ6Ko4XqM8UAeMMRqPw	
-***
-Pivot Calls Course: https://mega.nz/folder/ZMch1ahR#o5njNLc8gHjbH5fmzIaDKw (Decryption Key: o5njNLc8gHjbH5fmzIaDKw)
-***
-E book collection by mota BHAI: https://drive.google.com/drive/mobile/folders/1eIpH0RyJCGCQvhHZ8miP-DaGwU9bWqLb	
-***
-Al Brooks Trading course: https://mega.nz/folder/Q6A3HAiJ	
-***
-Webinar folder - Divider prime: https://drive.google.com/drive/folders/1_8TQSnqAq0VysMjL8lxZ0GhBk54XM5Dt?usp=sharing	
-***
-Mega folder by panda697	https://mega.nz/folder/COQ2HLJA#jhp5TTypdRvNgrjTMf_vww	
-***
-Mega folder by div prime: https://mega.nz/folder/COQ2HLJA#jhp5TTypdRvNgrjTMf_vww	
-***
-Books on investing and options: https://mega.nz/folder/kfgTTAJA#Ejyf2h7B_U-rYVbzpJ_OWg	
-***
-Mega folder by Ha: https://mega.nz/folder/NUMiQRzT#pfjZS6uRgB65XTGp8bcDtQ	
-***
-Trading psychology books: https://mega.nz/folder/ZXoj0a6I (Decryption Key: j68ua5XB4bRMTTBc2AXQ7Q)  
-***Crypto Mega link: https://mega.nz/folder/6GwzWDyI#S5mJK_DyXcUZrXrShqzqdA	
-Options buying course by Power of stocks: http://www.mediafire.com/file/4fnux6gj6bbqid7/Power_Of_Stocks_Special_Option_Buyers_Program.rar/file	
-ChetPg's session on metals: https://drive.google.com/file/d/14HzKMUDfxX2X8H9GNegWT0_YCNdsqxdR/view	
-Investopedia all videos: https://onedrive.live.com/redir?resid=C02984E45DA90A97%215827&authkey=%21AF8p0_uj1HfzUvs&page=View&wd=target%28Table%20of%20Contents.one%7C4f66eb14-b9dd-4473-9d8e-b5a933120c54%2FTable%20of%20Contents%7Cebee7938-7e1d-44c0-8b6b-d5b51ba90e3a%2F%29	
-Sensibull Options Trading Course: https://mega.nz/folder/mKgggDCC#tnxKUe26_D2vFEb_YHVOiw	
-Al Brooks - Price Action books full set: https://mega.nz/folder/5NY0QZpA (Decryption Key: drEb_9YkuApr2htL5DtMqA)
+> Dummies Guide To Options 1: https://www.youtube.com/watch?v=m0JuFJGfZQ0&list=PL2WBliq9DVzudjwmvjWeIpUZMKBnJ8O7N
+> ***
+> Option Guides for download: https://optionalpha.com/members/guides-checklists	
+> ***
+> Rachana Ranade All Courses: https://mega.nz/folder/xgdWnDLb#s3KOdZETPzfhGPNJ6Gty7w	
+> ***
+> Cryptocurrency course: https://mega.nz/folder/t5AHHYzK#1tJXwpfYFHOSPrVdUDXlcw	
+> ***
+> MULTIPLE trading and investing courses free: https://mega.nz/folder/4kghlRza#mPEGbLTy55UBoLxK08GP4g/folder/co5RRbID	
+> ***
+> Mega folders by Snitch_2411:
+> https://mega.nz/folder/4kghlRza#mPEGbLTy55UBoLxK08GP4g/folder/co5RRbIDD	
+> https://mega.nz/folder/XtwQkLwL#NHI2kkA2OXZdEysZbmxHFA	
+> https://mega.nz/folder/xgdWnDLb#s3KOdZETPzfhGPNJ6Gty7ww	
+> ***
+> Booming Bulls Premium course: https://mega.nz/folder/iZEUwRLL#Occ1VTwrErEtJiDz1av3UQ	
+> ***
+> E book collection by eleven: https://drive.google.com/drive/folders/1eIpH0RyJCGCQvhHZ8miP-DaGwU9bWqLb	
+> ***
+> Mega folder by nilang: https://mega.nz/folder/b4tXTToB#jVuDVVPVJwOSqzh2t-IjJw	
+> ***
+> Mega 7.9TB folder by @***** ka sarkar: https://mega.nz/folder/ZyIFzILA#Hpg-s4ry-i9NHLW65VweIQ	
+> ***
+> Mega folder by AT127: https://mega.nz/folder/W1wmxQIb#f6YJ5WjVpaRiehnzYM5sfA	
+> ***
+> Madras Trader Course: https://mega.nz/folder/JFtkWJbI#gt1FQ6Ko4XqM8UAeMMRqPw	
+> ***
+> Pivot Calls Course: https://mega.nz/folder/ZMch1ahR#o5njNLc8gHjbH5fmzIaDKw (Decryption Key: o5njNLc8gHjbH5fmzIaDKw)
+> ***
+> E book collection by mota BHAI: https://drive.google.com/drive/mobile/folders/1eIpH0RyJCGCQvhHZ8miP-DaGwU9bWqLb	
+> ***
+> Al Brooks Trading course: https://mega.nz/folder/Q6A3HAiJ	
+> ***
+> Webinar folder - Divider prime: https://drive.google.com/drive/folders/1_8TQSnqAq0VysMjL8lxZ0GhBk54XM5Dt?usp=sharing	
+> ***
+> Mega folder by panda697	https://mega.nz/folder/COQ2HLJA#jhp5TTypdRvNgrjTMf_vww	
+> ***
+> Mega folder by div prime: https://mega.nz/folder/COQ2HLJA#jhp5TTypdRvNgrjTMf_vww	
+> ***
+> Books on investing and options: https://mega.nz/folder/kfgTTAJA#Ejyf2h7B_U-rYVbzpJ_OWg	
+> ***
+> Mega folder by Ha: https://mega.nz/folder/NUMiQRzT#pfjZS6uRgB65XTGp8bcDtQ	
+> ***
+> Trading psychology books: https://mega.nz/folder/ZXoj0a6I (Decryption Key: j68ua5XB4bRMTTBc2AXQ7Q)  
+> ***
+> Crypto Mega link: https://mega.nz/folder/6GwzWDyI#S5mJK_DyXcUZrXrShqzqdA	
+> ***
+> Options buying course by Power of stocks: http://www.mediafire.com/file/4fnux6gj6bbqid7/Power_Of_Stocks_Special_Option_Buyers_Program.rar/file	
+> ***
+> ChetPg's session on metals: https://drive.google.com/file/d/14HzKMUDfxX2X8H9GNegWT0_YCNdsqxdR/view	
+> ***
+> Investopedia all videos: https://onedrive.live.com/redir?resid=C02984E45DA90A97%215827&authkey=%21AF8p0_uj1HfzUvs&page=View&wd=target%28Table%20of%20Contents.one%7C4f66eb14-b9dd-4473-9d8e-b5a933120c54%2FTable%20of%20Contents%7Cebee7938-7e1d-44c0-8b6b-d5b51ba90e3a%2F%29	
+> ***
+> Sensibull Options Trading Course: https://mega.nz/folder/mKgggDCC#tnxKUe26_D2vFEb_YHVOiw	
+> ***
+> Al Brooks - Price Action books full set: https://mega.nz/folder/5NY0QZpA (Decryption Key: drEb_9YkuApr2htL5DtMqA)

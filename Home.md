@@ -8,6 +8,8 @@
 ## Important Links
 > Free Strategy builder for FnO: https://www.indianstreetbets.co/options (Enable all cookies)
 > ***
+> ISB Bible: https://skinny-rondeletia-5db.notion.site/IndianStreetBets-Resources-0a2677656a0a4c6681b8f49cf0e59f48
+> ***
 > OI, whale short and long Position, liquidation tool for cryptocurrency: https://www.viewbase.com/
 > ***
 > Wyckoff, explanation between distribution & reaccumulation https://stockcharts.com/articles/wyckoff/2015/07/rev-up-with-reaccumulation-trading-ranges.html#:~:text=The%20Buying%20Climax%20is%20the,referred%20to%20as%20a%20Distribution
